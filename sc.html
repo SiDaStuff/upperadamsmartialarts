@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class Schedule - Upper Adams Martial Arts</title>
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="favicon.png">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --red: #af1311;
+            --dark: #222;
+            --light: #f8f9fa;
+            --white: #fff;
+            --shadow: 0 6px 20px rgba(0,0,0,0.1);
+        }
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: var(--light);
+            color: var(--dark);
+        }
+        header {
+            background-color: var(--white);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .logo {
+            height: 60px;
+            cursor: pointer;
+        }
+        .navbar-nav .nav-link {
+            color: var(--dark);
+            font-weight: 600;
+            position: relative;
+        }
+        .navbar-nav .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: var(--red);
+            transition: width 0.3s;
+        }
+        .navbar-nav .nav-link:hover::after {
+            width: 100%;
+        }
+        .btn-red {
+            background-color: var(--red);
+            color: var(--white);
+            padding: 15px 30px;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: block;
+            text-align: center;
+            font-size: 1.2rem;
+            max-width: 300px;
+            margin: 40px auto 0;
+            box-shadow: var(--shadow);
+        }
+        .btn-red:hover {
+            background-color: #8a0f0b;
+            transform: scale(1.05);
+        }
+        .schedule-section {
+            padding: 80px 0;
+            background: linear-gradient(to bottom right, #fff, #f4f4f4);
+        }
+        .schedule-title {
+            color: var(--red);
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 3rem;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 2rem;
+            position: relative;
+            animation: fadeInDown 1s ease;
+        }
+        .schedule-title::after {
+            content: '';
+            display: block;
+            width: 120px;
+            height: 4px;
+            background: linear-gradient(90deg, var(--red), #ff4d4d);
+            margin: 15px auto;
+            border-radius: 2px;
+        }
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .schedule-card {
+            background: var(--white);
+            border-radius: 15px;
+            box-shadow: var(--shadow);
+            padding: 30px;
+            margin-bottom: 30px;
+            border-left: 5px solid var(--red);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .schedule-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+        }
+        .schedule-card h3 {
+            color: var(--red);
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+        }
+        .schedule-card h3 i {
+            margin-right: 12px;
+            font-size: 1.4rem;
+        }
+        .schedule-card p {
+            font-size: 1.1rem;
+            margin-bottom: 0;
+            color: var(--dark);
+        }
+        .features {
+            text-align: center;
+            margin-top: 50px;
+        }
+        .feature-item {
+            display: inline-block;
+            max-width: 250px;
+            padding: 20px;
+            background: var(--white);
+            border-radius: 15px;
+            box-shadow: var(--shadow);
+            margin: 10px;
+            transition: transform 0.3s;
+        }
+        .feature-item:hover {
+            transform: scale(1.05);
+        }
+        .feature-item i {
+            font-size: 2rem;
+            color: var(--red);
+            margin-bottom: 10px;
+        }
+        footer {
+            background: linear-gradient(135deg, var(--dark), #111);
+            color: var(--white);
+            padding: 30px 0;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <nav class="navbar navbar-expand-lg navbar-light">
+            <a class="navbar-brand" href="index.html">
+                <img src="logo.png" alt="Upper Adams Martial Arts Logo" class="logo">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="index.html#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#contact">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                </ul>
+            </div>
+        </nav>
+    </div>
+</header>
+
+<section class="schedule-section">
+    <div class="container">
+        <h1 class="schedule-title">Class Schedule</h1>
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="schedule-card">
+                    <h3><i class="fas fa-calendar-alt"></i> Tuesdays</h3>
+                    <p>6:00 PM – 7:00 PM</p>
+                </div>
+                <div class="schedule-card">
+                    <h3><i class="fas fa-calendar-alt"></i> Wednesdays</h3>
+                    <p>6:00 PM – 7:00 PM</p>
+                </div>
+                <div class="schedule-card">
+                    <h3><i class="fas fa-calendar-alt"></i> Saturdays</h3>
+                    <p>9:00 AM – 10:00 AM</p>
+                </div>
+                <a href="index.html#contact" class="btn-red">Contact Us</a>
+            </div>
+        </div>
+
+        <div class="features">
+            <div class="feature-item">
+                <i class="fas fa-bolt"></i>
+                <h5>High-Energy Classes</h5>
+                <p>Stay engaged and excited with dynamic martial arts sessions.</p>
+            </div>
+            <div class="feature-item">
+                <i class="fas fa-users"></i>
+                <h5>Small Group Focus</h5>
+                <p>Enjoy personalized attention in a friendly, close-knit environment.</p>
+            </div>
+            <div class="feature-item">
+                <i class="fas fa-heartbeat"></i>
+                <h5>Fitness Boost</h5>
+                <p>Improve strength, flexibility, and endurance with every class.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <p>&copy; 2025 Upper Adams Martial Arts. All rights reserved.</p>
+    </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
